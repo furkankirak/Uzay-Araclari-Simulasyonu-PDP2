@@ -1,0 +1,16 @@
+{
+    "files.associations": {
+        "string.h": "c",
+        "math.h": "c",
+        "gezegen.h": "c",
+        "kisi.h": "c",
+        "boolean.h": "c",
+        "uzayaracilist.h": "c",
+        "dosyaokuma.h": "c",
+        "stdlib.h": "c",
+        "stdio.h": "c",
+        "kayacgezegen.h": "c",
+        "uzayaraci.h": "c",
+        "simulasyon.h": "c"
+    }
+}
